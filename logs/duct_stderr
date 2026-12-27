@@ -1,0 +1,65 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-27 13:48:49,905 [    INFO] Validating 32 files
+2026-12-27 13:48:58,812 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:58,861 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:58,976 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:59,061 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:59,102 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:59,336 [    INFO] [1/32] sub-SO1/sub-SO1_ses-SO1-230706-PostStim_ecephys.nwb: OK
+2026-12-27 13:48:59,494 [    INFO] [2/32] sub-SO1/sub-SO1_ses-SO1-230705-PreStim_ecephys.nwb: 3 issues
+2026-12-27 13:48:59,494 [    INFO] [3/32] sub-SO1/sub-SO1_ses-SO1-230629-PostStim_ecephys.nwb: OK
+2026-12-27 13:48:59,597 [    INFO] [4/32] sub-SO1/sub-SO1_ses-SO1-230622-PreStim_ecephys.nwb: OK
+2026-12-27 13:48:59,631 [    INFO] [5/32] sub-SO1/sub-SO1_ses-SO1-230705-PostStim_ecephys.nwb: 3 issues
+2026-12-27 13:48:59,632 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:59,882 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:48:59,951 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-27 13:49:00,204 [    INFO] [6/32] sub-SO1/sub-SO1_ses-SO1-230615-PreStim_ecephys.nwb: OK
+2026-12-27 13:49:00,413 [    INFO] [7/32] sub-SO1/sub-SO1_ses-SO1-230718-WestPreStim_ecephys.nwb: OK
+2026-12-27 13:49:00,507 [    INFO] [8/32] sub-SO1/sub-SO1_ses-SO1-230615-PostStim_ecephys.nwb: OK
+2026-12-27 13:49:01,420 [    INFO] [9/32] sub-SO1/sub-SO1_ses-SO1-230629-PreStim_ecephys.nwb: OK
+2026-12-27 13:49:01,629 [    INFO] [10/32] sub-SO1/sub-SO1_ses-SO1-230622-PostStim_ecephys.nwb: OK
+2026-12-27 13:49:01,673 [    INFO] [11/32] sub-SO1/sub-SO1_ses-SO1-230718-WestPostStim_ecephys.nwb: OK
+2026-12-27 13:49:02,105 [    INFO] [12/32] sub-SO1/sub-SO1_ses-SO1-230613-PostStim_ecephys.nwb: OK
+2026-12-27 13:49:02,230 [    INFO] [13/32] sub-SO1/sub-SO1_ses-SO1-230620-PreStim_ecephys.nwb: OK
+2026-12-27 13:49:02,268 [    INFO] [14/32] sub-SO1/sub-SO1_ses-SO1-230706-PreStim_ecephys.nwb: OK
+2026-12-27 13:49:02,615 [    INFO] [15/32] sub-SO1/sub-SO1_ses-SO1-230622-Full_ecephys.nwb: 3 issues
+2026-12-27 13:49:02,856 [    INFO] [16/32] sub-SO1/sub-SO1_ses-20230721T111144_ecephys.nwb: OK
+2026-12-27 13:49:03,570 [    INFO] [17/32] sub-SO1/sub-SO1_ses-SO1-230620-PostStim_ecephys.nwb: OK
+2026-12-27 13:49:03,869 [    INFO] [18/32] sub-SO1/sub-SO1_ses-SO1-230613-PreStim_ecephys.nwb: OK
+2026-12-27 13:49:04,102 [    INFO] [19/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-5uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:04,569 [    INFO] [20/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-10uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:04,631 [    INFO] [21/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-60uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:04,825 [    INFO] [22/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-50uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:05,011 [    INFO] [23/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-40uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:05,137 [    INFO] [24/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-20uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:06,045 [    INFO] [25/32] sub-BO2/sub-BO2_ses-BO2-W1Stim-111723-30uA233uS_ecephys.nwb: OK
+2026-12-27 13:49:06,230 [    INFO] [26/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-5uA_ecephys.nwb: OK
+2026-12-27 13:49:06,394 [    INFO] [27/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-20uA_ecephys.nwb: OK
+2026-12-27 13:49:06,850 [    INFO] [28/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-40uA_ecephys.nwb: OK
+2026-12-27 13:49:06,865 [    INFO] [29/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-10uA_ecephys.nwb: OK
+2026-12-27 13:49:07,253 [    INFO] [30/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-30uA_ecephys.nwb: OK
+2026-12-27 13:49:07,271 [    INFO] [31/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-60uA_ecephys.nwb: OK
+2026-12-27 13:49:07,557 [    INFO] [32/32] sub-BO14/sub-BO14_ses-BO14-W5D1-062524-50uA_ecephys.nwb: OK
+2026-12-27 13:49:08,898 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 41
+By severity:
+  ERROR: 6
+  WARNING: 3
+  INFO: 32
+By validator:
+  dandi: 32
+  nwbinspector: 9
+By standard:
+  DANDI-LAYOUT: 32
+  N/A: 9
+2026-12-27 13:49:08,898 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-13.48.48Z-3855.log
+2026-12-27 13:49:09,636 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.27-13.49.09Z-12531.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
